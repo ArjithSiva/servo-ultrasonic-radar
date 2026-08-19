@@ -1,4 +1,4 @@
-    # 04 — Servo + Ultrasonic Radar Scanner
+    # Servo + Ultrasonic Radar Scanner
 
 Sweeps an SG90 servo 0°–180° with the HC-SR04 mounted on top, printing
 `angle,distance` pairs over Serial. Open the Arduino IDE's **Serial Plotter**
